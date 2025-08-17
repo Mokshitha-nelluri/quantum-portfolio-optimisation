@@ -1,0 +1,7 @@
+cvxpy
+matplotlib
+networkx
+numpy
+pandas
+pennylane[default]
+scipy
